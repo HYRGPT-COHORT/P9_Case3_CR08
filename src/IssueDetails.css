@@ -1,0 +1,134 @@
+.issueDetails {
+  background: #fff;
+  padding: 16px;
+}
+.topBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+.title {
+  margin: 0;
+  font-weight: 900;
+  color: #ed8b00;
+}
+.editBtn {
+  border: 1px solid #ddd;
+  background: #fff;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.descRow{
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.descActions{
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+}
+
+/* your existing .descBlock no longer needs border-bottom (optional) */
+.descBlock{
+  padding: 0;
+  border-bottom: 0;
+}
+.label {
+  font-weight: 800;
+  color: #63666a;
+  margin-bottom: 6px;
+}
+.desc {
+  color: #111827;
+}
+
+
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 16px;
+  padding-top: 14px;
+}
+.sectionTitle {
+  font-size: 18px;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.left .row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid #f1f1f1;
+}
+
+.tag {
+  display: inline-block;
+  background: #046e38;
+  color: #fff;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.rightCard {
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 12px;
+}
+.editIssueBtn {
+  float: right;
+  background: #111827;
+  color: #fff;
+  border: 0;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+.meta {
+  padding: 6px 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+.status {
+  color: #046e38;
+  font-weight: 900;
+}
+.assignee {
+  color: #046e38;
+  font-weight: 900;
+}
+
+.priWrap {
+  margin-top: 10px;
+}
+.pill {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 900;
+  background: #e9ecef;
+}
+.pri-high {
+  background: #ffd1d1;
+}
+.pri-medium {
+  background: #ffe7b8;
+}
+.pri-low {
+  background: #d9f3df;
+}

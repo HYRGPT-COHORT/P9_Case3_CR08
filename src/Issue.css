@@ -1,0 +1,108 @@
+.issueBoard {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.issueColHeader {
+  background: #f5f6f7;
+  border-top: 4px solid #bbbdbf;
+  padding: 10px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.issueColTitle { font-weight: 700; font-size: 13px; letter-spacing: 0.3px; }
+.issueColCount {
+  background: #e9ecef;
+  border-radius: 999px;
+  padding: 2px 8px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.issueColBody { padding: 10px 0; display: flex; flex-direction: column; gap: 10px; }
+
+.issueCard {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 10px 12px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+.issueCardTop { display: flex; justify-content: space-between; color: #75787b; font-size: 12px; }
+.issueTitle { font-weight: 700; margin-top: 6px; }
+.issueDesc { color: #63666a; font-size: 13px; margin-top: 4px; }
+
+.issueCardBottom {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.issuePill {
+  font-size: 12px;
+  font-weight: 700;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: #e9ecef;
+}
+
+.pri-high { background: #ffd1d1; }
+.pri-medium { background: #ffe7b8; }
+.pri-low { background: #d9f3df; }
+
+.issueAssignee{
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;              /* enables ellipsis */
+}
+
+.issueAvatar{
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #e9ecef;
+  flex: 0 0 26px;
+}
+
+.issueAssignee span{
+  font-size: 13px;
+  font-weight: 600;
+  color: #53565a;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 140px;          /* tweak based on your card width */
+}
+
+/* Optional: make bottom row look like the screenshot */
+.issueCardBottom{
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.issuePill{
+  margin-left: auto;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: #e9ecef;
+  white-space: nowrap;
+}
+
+/* Optional: if you want a slightly lighter assignee row background */
+.issueAssignee{
+  padding: 3px 6px;
+  border-radius: 999px;
+  background: #f5f6f7;
+}
